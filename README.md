@@ -22,5 +22,8 @@ Gli appunti sono scritti con parole mie a partire dalle videolezioni del corso. 
 | 12 | 06/11/2026 | Local analysis (cluster di associazione, metrici, scalari) e global analysis; classificazione e Naive Bayes *(dalla videolezione, non ancora studiata)* | [12 LEZ UNIVERSITA'](<12%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 13 | 17/11/2026 | Smoothing di Laplace; clustering gerarchico (single link, complete link, group average) ed euristico (Rocchio, K-means); multi-cluster hypothesis *(dalla videolezione, non ancora studiata)* | [13 LEZ UNIVERSITA'](<13%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 14 | 20/11/2026 | Introduzione alla valutazione; la nozione di rilevanza (quattro dimensioni, topicality, mobile, e-commerce); crowdsourcing *(dalla videolezione, non ancora studiata)* | [14 LEZ UNIVERSITA'](<14%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 15 | 24/11/2026 | Metriche: precision e recall, dark matter problem, curva precision-recall (11 livelli di recall), fallout e generality factor, F-measure ed E-measure, normalized recall, expected search length, average precision e MAP, prime idee su GMAP *(dalla videolezione, non ancora studiata)* | [15 LEZ UNIVERSITA'](<15%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 16 | 27/11/2026 | GMAP, AP histogram, precision@n e R-precision, DCG e NDCG, sliding ratio, ADM; metodologie: test collection e user study, pooling, TREC (topic, run) *(dalla videolezione, non ancora studiata)* | [16 LEZ UNIVERSITA'](<16%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 17 | 01/12/2026 | TREC: qrels, trec_eval, track e plateau; NTCIR, CLEF, INEX e paradigma di Cranfield; user study su FIRE, VIEWER, Credino e Credo Mobile *(dalla videolezione, non ancora studiata)* | [17 LEZ UNIVERSITA'](<17%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 
-Ultimo aggiornamento: 2026-12-12
+Ultimo aggiornamento: 2026-12-13
